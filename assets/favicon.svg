@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sittal Basyal monogram">
+  <rect width="64" height="64" fill="#e8ebdf"/>
+  <rect x="10.5" y="10.5" width="43" height="43" fill="none" stroke="#1a1d18" stroke-width="1"/>
+  <text x="32" y="39" font-family="'Archivo', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#1a1d18" text-anchor="middle" letter-spacing="-0.5">SB</text>
+  <rect x="46" y="46" width="7" height="7" fill="#3f5c47"/>
+</svg>

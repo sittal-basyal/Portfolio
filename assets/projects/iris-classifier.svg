@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Three clusters of dots in ink, pine, and ochre">
+  <rect width="1200" height="750" fill="#dbe0d3"/>
+  <path d="M210 610 1010 150" fill="none" stroke="#1a1d18" stroke-width="1" stroke-opacity=".28"/>
+  <g fill="#1a1d18">
+    <circle cx="300" cy="512" r="9"/><circle cx="336" cy="536" r="9"/><circle cx="274" cy="548" r="9"/>
+    <circle cx="362" cy="496" r="9"/><circle cx="312" cy="480" r="9"/><circle cx="378" cy="528" r="9"/>
+    <circle cx="258" cy="500" r="9"/><circle cx="342" cy="566" r="9"/><circle cx="398" cy="552" r="9"/>
+  </g>
+  <g fill="#3f5c47">
+    <circle cx="592" cy="376" r="9"/><circle cx="630" cy="352" r="9"/><circle cx="564" cy="340" r="9"/>
+    <circle cx="656" cy="392" r="9"/><circle cx="608" cy="412" r="9"/><circle cx="544" cy="380" r="9"/>
+    <circle cx="690" cy="360" r="9"/><circle cx="638" cy="428" r="9"/><circle cx="582" cy="312" r="9"/>
+  </g>
+  <g fill="#b39a3c">
+    <circle cx="884" cy="250" r="9"/><circle cx="922" cy="228" r="9"/><circle cx="856" cy="226" r="9"/>
+    <circle cx="948" cy="268" r="9"/><circle cx="900" cy="292" r="9"/><circle cx="838" cy="268" r="9"/>
+    <circle cx="974" cy="236" r="9"/><circle cx="936" cy="310" r="9"/><circle cx="874" cy="204" r="9"/>
+  </g>
+</svg>

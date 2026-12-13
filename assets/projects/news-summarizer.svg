@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Many fine lines on the left condensing into three short bars on the right">
+  <rect width="1200" height="750" fill="#dbe0d3"/>
+  <g fill="#1a1d18">
+    <rect x="180" y="180" width="440" height="5"/>
+    <rect x="180" y="214" width="360" height="5"/>
+    <rect x="180" y="248" width="420" height="5"/>
+    <rect x="180" y="282" width="300" height="5"/>
+    <rect x="180" y="316" width="450" height="5"/>
+    <rect x="180" y="350" width="380" height="5"/>
+    <rect x="180" y="384" width="260" height="5"/>
+    <rect x="180" y="418" width="430" height="5"/>
+    <rect x="180" y="452" width="330" height="5"/>
+    <rect x="180" y="486" width="410" height="5"/>
+    <rect x="180" y="520" width="240" height="5"/>
+    <rect x="180" y="554" width="350" height="5"/>
+  </g>
+  <g fill="#3f5c47">
+    <rect x="790" y="318" width="252" height="16"/>
+    <rect x="790" y="368" width="196" height="16"/>
+    <rect x="790" y="418" width="136" height="16"/>
+  </g>
+  <path d="M790 290h252" fill="none" stroke="#1a1d18" stroke-width="1" stroke-opacity=".4"/>
+</svg>

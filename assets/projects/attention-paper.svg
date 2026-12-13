@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Three sheets of paper stacked, with a deep pine block on the front page">
+  <rect width="1200" height="750" fill="#dbe0d3"/>
+  <g fill="#eef0e6" stroke="#1a1d18" stroke-width="2">
+    <rect x="238" y="128" width="372" height="472"/>
+    <rect x="268" y="158" width="372" height="472"/>
+    <rect x="298" y="188" width="372" height="472"/>
+  </g>
+  <rect x="568" y="374" width="68" height="252" fill="#3f5c47"/>
+  <rect x="334" y="566" width="22" height="22" fill="#b39a3c"/>
+  <path d="M298 620h372" fill="none" stroke="#1a1d18" stroke-width="2"/>
+  <path d="M760 552h286" fill="none" stroke="#1a1d18" stroke-width="1" stroke-opacity=".35"/>
+  <path d="M760 584h186" fill="none" stroke="#1a1d18" stroke-width="1" stroke-opacity=".35"/>
+</svg>

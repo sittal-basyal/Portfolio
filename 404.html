@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#e8ebdf" />
+  <meta name="robots" content="noindex, follow" />
+  <title>Page not found — Sittal Basyal</title>
+  <meta name="description" content="This page does not exist. Return to Sittal Basyal's portfolio to explore LLM and generative AI work." />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,300..700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #e8ebdf;
+      --ink: #1a1d18;
+      --muted: #585f52;
+      --line: #c3c9b8;
+      --accent: #3f5c47;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Archivo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.55;
+      letter-spacing: -0.005em;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+    h1, p { margin: 0; }
+
+    .wrap {
+      width: min(100% - 48px, 1180px);
+      margin: 0 auto;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 24px 0;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 4px;
+      min-height: 44px;
+      text-decoration: none;
+      font-size: 1.02rem;
+      font-weight: 500;
+      letter-spacing: -0.022em;
+    }
+
+    .brand__dot {
+      width: 5px;
+      height: 5px;
+      background: var(--accent);
+    }
+
+    .top__meta {
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.6fr);
+      align-items: end;
+      gap: 48px;
+      padding: 96px 0 72px;
+    }
+
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 22px;
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 500;
+    }
+
+    .label::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      background: var(--accent);
+    }
+
+    h1 {
+      max-width: 13ch;
+      font-size: clamp(2.7rem, 7vw, 5.4rem);
+      font-weight: 500;
+      line-height: 0.95;
+      letter-spacing: -0.048em;
+      text-wrap: balance;
+    }
+
+    .lede {
+      max-width: 46ch;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 24px;
+      margin-top: 34px;
+    }
+
+    .link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      text-decoration: none;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 2px;
+    }
+
+    .link--strong {
+      color: var(--ink);
+      border-color: var(--ink);
+    }
+
+    .link:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .link svg {
+      width: 13px;
+      height: 13px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .mark {
+      justify-self: end;
+      font-size: clamp(5rem, 13vw, 10rem);
+      font-weight: 500;
+      font-stretch: 88%;
+      line-height: 0.8;
+      letter-spacing: -0.06em;
+      color: transparent;
+      -webkit-text-stroke: 1px var(--line);
+      user-select: none;
+    }
+
+    .bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 24px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.76rem;
+    }
+
+    .bottom a {
+      text-decoration: none;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .bottom a:hover { color: var(--ink); }
+
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 32px, 1180px); }
+
+      main {
+        grid-template-columns: minmax(0, 1fr);
+        align-content: start;
+        gap: 48px;
+        padding: 64px 0;
+      }
+
+      .mark { justify-self: start; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/" aria-label="Sittal Basyal — home">
+        <span>Sittal Basyal</span>
+        <span class="brand__dot" aria-hidden="true"></span>
+      </a>
+      <p class="top__meta">sittalbasyal.com.np</p>
+    </header>
+
+    <main>
+      <div>
+        <p class="label">Error 404</p>
+        <h1>This page doesn&rsquo;t exist.</h1>
+        <p class="lede">The link may be broken, or the page may have moved. Head back to the portfolio to explore the work, the toolkit, and the learning record.</p>
+
+        <div class="actions">
+          <a class="link link--strong" href="/">
+            Back to portfolio
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
+          </a>
+          <a class="link" href="/#projects">
+            Selected work
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+          <a class="link" href="mailto:bashyalshittal@gmail.com">
+            Email me
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6" /></svg>
+          </a>
+        </div>
+      </div>
+
+      <p class="mark" aria-hidden="true">404</p>
+    </main>
+
+    <footer class="bottom">
+      <p>© <span id="year">2026</span> Sittal Basyal</p>
+      <p>Nepal · <a href="https://sittalbasyal.com.np">sittalbasyal.com.np</a></p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+  </script>
+</body>
+</html>
